@@ -57,3 +57,14 @@ string2 = string1.replace("python", "pythons")
 # printing the result
 print('output sentence is : ' + string2)
 
+
+
+Output screenshots 
+
+![](https://raw.githubusercontent.com/gbhmh/ICP1/master/replace.JPG)
+
+
+
+
+![](https://raw.githubusercontent.com/gbhmh/ICP1/master/delchar.JPG)
+
